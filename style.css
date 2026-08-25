@@ -1,0 +1,196 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    background-color: #f4f7fb;
+    font-family: "Times New Roman", serif;
+    color: #111;
+}
+header{
+    background-color: #064a9b;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    border: 1px solid #064a9b;
+}
+header h1{
+    margin: 0;
+    font-size: 42px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+nav{
+    text-decoration: none;
+    color: #0b3468;
+    font-size: 27px;
+    margin: 0 28px;
+}
+nav span{
+    color: #222;
+    font-size: 24px;
+}
+section{
+    background-color: white;
+    margin: 10px;
+    padding: 18px 40px;
+    border: 1px solid #8aaac8;
+}
+section h2{
+    color: #123b6d;
+    font-size: 32px;
+    margin: 0 0 15px 0;
+    font-weight: bold;
+}
+.welcome{
+    text-align: center;
+    background-color: #eef6fd;
+    padding: 20px;
+}
+.welcome h2{
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+.welcome img{
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+section ul{
+    margin-top: 10px;
+    padding-left: 35px;
+}
+section li{
+    font-size: 25px;
+    margin: 15px 0;
+}
+table{
+    width: 95%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    font-size: 22px;
+}
+th,
+td{
+    border: 1px solid #9aa9bd;;
+    padding: 10px;
+    text-align: center;
+}
+th{
+    background-color: #0758ae;
+    color: white;
+    font-weight: bold;
+}
+td{
+    background-color: white;
+}
+form{
+    width: 90%;
+    margin: 0 auto;
+    padding: 5px 0 15px;
+}
+.form-row{
+    display: flex;
+    align-items: center;
+    margin: 12px 0;
+}
+.form-row{
+    display: flex;
+    align-items: center;
+    margin: 12px 0;
+}
+.form-row label:first-child{
+    width: 160px;
+    text-align: right;
+    margin-right: 15px;
+    font-size: 21px;
+}
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 365px;
+    height: 38px;
+    border: 1px solid #999;
+    border-radius: 5px;
+    padding: 8px;
+    font-size: 18px;
+}
+select{
+    width: 365px;
+    height: 38px;
+    border: 1px solid #999;
+    border-radius: 5px;
+    padding: 8px;
+    font-size: 18px;
+}
+select{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 12px;
+    font-size: 20px;
+}
+.skills > label:first-child{
+    width: 25px;
+    height: 25px;
+    margin-left: 18px;
+    margin-right: 8px;
+}
+.skills input[type="checkbox"]{
+    width: 25px;
+    height: 25px;
+    margin-left: 18px;
+    margin-right: 8px;
+}
+button{
+    display: block;
+    margin: 20px auto 0;
+    background-color: #0758ae;
+    color: white;
+    padding: 10px 50px;
+    border: none;
+    border-radius: 6px;
+    font-family: "Times New Roman", serif;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #064589;
+}
+footer{
+    background-color: #064a9b;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+@media (max-width: 800x){
+    nav a{
+        margin: 0 10px 10px 0;
+        font-size: 20px;
+    }
+    .welcome img{
+        width: 90%;
+    }
+    form{
+        width: 100%;
+    }
+   .form-row label:first-child{
+        width: 120px;   
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="password"] {
+        width: 60%;
+    }
+    table{
+        width: 100%;
+        font-size: 17px;
+    }
+
+}
